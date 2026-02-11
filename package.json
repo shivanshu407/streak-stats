@@ -1,0 +1,11 @@
+{
+  "name": "streak-stats",
+  "version": "1.0.0",
+  "description": "🔥 Custom GitHub streak stats SVG card — accurate, private-repo-aware, beautiful.",
+  "main": "api/index.js",
+  "author": "shivanshu407",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
